@@ -1,0 +1,244 @@
+@property --gg-top { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --gg-middle { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --gg-bottom { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --gg-side { syntax: "<color>"; inherits: true; initial-value: transparent; }
+@property --gg-shadow { syntax: "<color>"; inherits: true; initial-value: transparent; }
+/* Firefox for Windows: translucent light-style traffic lights.
+   Append to userChrome.css, or import this file from its first lines.
+   No opaque title-bar background; the COLOURED FACES also contain alpha.
+   Native button actions and maximize/restore visibility remain Firefox's.
+   Adjust the rgba alpha values to change how much of your theme shows through.
+*/
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  @media not (forced-colors: active) {
+    /* Firefox supplies caption controls in three toolbars. The existing
+       theme fixes all three to the same coordinates, overriding native
+       visibility. Keep the navigation-bar set; never stack translucent faces.
+       If a window has no navigation-bar set, leave its native fallback alone. */
+    #navigator-toolbox:has(#nav-bar > .titlebar-buttonbox-container)
+      :is(#toolbar-menubar, #TabsToolbar) > .titlebar-buttonbox-container {
+      display: none !important;
+      visibility: collapse !important;
+    }
+
+    #nav-bar:has(> .titlebar-buttonbox-container) {
+      position: relative !important;
+      padding-left: 100px !important;
+    }
+
+    #nav-bar > .titlebar-buttonbox-container {
+      /* Anchor to the toolbar itself, not a fixed distance from the window.
+         This also follows the menu bar when it is shown or hidden. */
+      position: absolute !important;
+      inset: calc(50% - 15px) auto auto 10px !important;
+      height: 30px !important;
+      transform: none !important;
+      margin: 0 !important;
+    }
+
+    .titlebar-buttonbox-container,
+    .titlebar-buttonbox {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    .titlebar-buttonbox {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 4px !important;
+      padding-inline: 8px !important;
+      -moz-window-dragging: drag !important;
+    }
+
+    .titlebar-button {
+      appearance: none !important;
+      position: relative !important;
+      box-sizing: border-box !important;
+      width: 20px !important;
+      min-width: 20px !important;
+      height: 24px !important;
+      min-height: 24px !important;
+      flex: 0 0 20px !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      border: 0 !important;
+      background: transparent !important;
+      box-shadow: none !important;
+      -moz-window-dragging: no-drag !important;
+    }
+
+    .titlebar-button:hover,
+    .titlebar-button:active,
+    :root:-moz-window-inactive .titlebar-button {
+      background: transparent !important;
+    }
+
+    /* Current Firefox uses ::before for its Windows font icon.
+       Replace that icon, and also hide the older image-based icon. */
+    .titlebar-button > .toolbarbutton-icon {
+      display: none !important;
+    }
+
+    .titlebar-close {
+      order: 0 !important;
+      --gg-top: rgba(255, 94, 85, .86);
+      --gg-middle: rgba(251, 121, 115, .80);
+      --gg-bottom: rgba(247, 156, 150, .76);
+      --gg-side: rgba(156, 21, 19, .76);
+      --gg-shadow: rgba(239, 74, 67, .15);
+      --gg-symbol: #9e201b;
+      --gg-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-6.5%20-6.5%2013%2013%22%3E%3Cpath%20d%3D%22M-2.5%20-2.5L2.5%202.5M-2.5%202.5L2.5%20-2.5%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+    }
+
+    .titlebar-min {
+      order: 1 !important;
+      --gg-top: rgba(255, 176, 26, .90);
+      --gg-middle: rgba(255, 195, 53, .84);
+      --gg-bottom: rgba(255, 223, 86, .78);
+      --gg-side: rgba(179, 65, 21, .75);
+      --gg-shadow: rgba(233, 171, 27, .14);
+      --gg-symbol: #925700;
+      --gg-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-6.5%20-6.5%2013%2013%22%3E%3Cpath%20d%3D%22M-2.8%200H2.8%22%20stroke%3D%22black%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+    }
+
+    .titlebar-max,
+    .titlebar-restore {
+      order: 2 !important;
+      --gg-top: rgba(72, 197, 18, .88);
+      --gg-middle: rgba(126, 212, 87, .81);
+      --gg-bottom: rgba(180, 229, 154, .74);
+      --gg-side: rgba(22, 88, 23, .75);
+      --gg-shadow: rgba(64, 175, 40, .14);
+      --gg-symbol: #267b1b;
+      --gg-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-6.5%20-6.5%2013%2013%22%3E%3Cpath%20d%3D%22M-2.4%20-2.7H1.65Q2.1%20-2.7%201.8%20-2.4L-2.4%201.8Q-2.7%202.1%20-2.7%201.65V-2.4Q-2.7%20-2.7%20-2.4%20-2.7Z%22%2F%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-2.4%20-2.7H1.65Q2.1%20-2.7%201.8%20-2.4L-2.4%201.8Q-2.7%202.1%20-2.7%201.65V-2.4Q-2.7%20-2.7%20-2.4%20-2.7Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+    }
+
+    .titlebar-restore,
+    :root:is([sizemode="maximized"], [sizemode="fullscreen"]) .titlebar-max {
+      --gg-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-6.5%20-6.5%2013%2013%22%3E%3Cg%20transform%3D%22matrix%28-.9%200%200%20-.9%20-2.73%20-2.73%29%22%3E%3Cpath%20d%3D%22M-2.4%20-2.7H1.65Q2.1%20-2.7%201.8%20-2.4L-2.4%201.8Q-2.7%202.1%20-2.7%201.65V-2.4Q-2.7%20-2.7%20-2.4%20-2.7Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cg%20transform%3D%22matrix%28-.9%200%200%20-.9%20-2.73%20-2.73%29%22%3E%3Cpath%20d%3D%22M-2.4%20-2.7H1.65Q2.1%20-2.7%201.8%20-2.4L-2.4%201.8Q-2.7%202.1%20-2.7%201.65V-2.4Q-2.7%20-2.7%20-2.4%20-2.7Z%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+    }
+
+    .titlebar-button::before {
+      content: "" !important;
+      display: block !important;
+      position: absolute !important;
+      inset: 50% auto auto 50% !important;
+      /* Same normalized icon geometry as Anki, enlarged with the 15px face.
+         Face and symbol share the exact hit-target centre and transform. */
+      width: 15px !important;
+      height: 15px !important;
+      box-sizing: border-box !important;
+      border: 0 !important;
+      border-radius: 50% !important;
+      /* Coloured glass: no opaque base colour underneath these layers. */
+      background:
+        radial-gradient(ellipse at 35% 12%, rgba(255,255,255,.12), transparent 60%),
+        linear-gradient(to bottom, var(--gg-top), var(--gg-middle) 48%, var(--gg-bottom)) !important;
+      box-shadow:
+        inset .55px 0 .5px -.15px var(--gg-side),
+        inset -.55px 0 .5px -.15px var(--gg-side),
+        inset 0 .4px .3px rgba(255,255,255,.30),
+        inset 0 -.4px .4px rgba(0,0,0,.12),
+        0 1px 3px var(--gg-shadow) !important;
+      opacity: 1 !important;
+      filter: none !important;
+      transform: translate(-50%, -50%)
+        translate(var(--gg-x, 0px), var(--gg-y, 0px))
+        matrix(var(--gg-xx, 1), var(--gg-xy, 0), var(--gg-xy, 0), var(--gg-yy, 1), 0, 0)
+        scale(var(--gg-js-scale, var(--gg-press-scale, 1))) !important;
+      pointer-events: none !important;
+      transition: --gg-top 180ms ease, --gg-middle 180ms ease, --gg-bottom 180ms ease, --gg-side 180ms ease, --gg-shadow 180ms ease, opacity 180ms ease, transform 160ms cubic-bezier(.2,.8,.25,1) !important;
+    }
+
+    .titlebar-button::after {
+      content: "" !important;
+      display: block !important;
+      position: absolute !important;
+      inset: 50% auto auto 50% !important;
+      width: 15px !important;
+      height: 15px !important;
+      background: var(--gg-symbol) !important;
+      mask-image: var(--gg-icon) !important;
+      mask-repeat: no-repeat !important;
+      mask-position: center !important;
+      mask-size: contain !important;
+      opacity: 0 !important;
+      transform: translate(-50%, -50%)
+        translate(var(--gg-x, 0px), var(--gg-y, 0px))
+        matrix(var(--gg-xx, 1), var(--gg-xy, 0), var(--gg-xy, 0), var(--gg-yy, 1), 0, 0)
+        scale(var(--gg-js-scale, var(--gg-press-scale, 1))) !important;
+      pointer-events: none !important;
+      transition: opacity 140ms ease !important;
+    }
+
+    .titlebar-buttonbox:hover .titlebar-button::after,
+    .titlebar-buttonbox:focus-within .titlebar-button::after {
+      opacity: 1 !important;
+    }
+
+    :root:-moz-window-inactive .titlebar-buttonbox:not(:hover):not(:focus-within) .titlebar-button::before {
+      --gg-top: rgba(182,182,186,.86);
+      --gg-middle: rgba(149,149,156,.80);
+      --gg-bottom: rgba(169,169,176,.76);
+      --gg-side: rgba(92,92,101,.76);
+      --gg-shadow: rgba(0,0,0,.12);
+    }
+
+    .titlebar-button:active::before {
+      --gg-press-scale: 1.13;
+    }
+
+    .titlebar-button[data-gg-ready] {
+      --gg-js-scale: 1;
+    }
+
+    .titlebar-button[data-gg-ready]::before,
+    .titlebar-button[data-gg-ready]::after {
+      /* JavaScript owns spring timing; do not add a second CSS easing. */
+      transition: --gg-top 180ms ease, --gg-middle 180ms ease, --gg-bottom 180ms ease, --gg-side 180ms ease, --gg-shadow 180ms ease, opacity 140ms ease !important;
+    }
+
+    /* Keep the small face and SVG symbol on the same rendering path at rest
+       and in motion. Promoting/demoting tiny transformed surfaces can change
+       their sampling during the final, subpixel part of the rebound. */
+    .titlebar-button::before,
+    .titlebar-button::after {
+      will-change: auto !important;
+    }
+
+    #nav-bar > .titlebar-buttonbox-container {
+      align-items: center !important;
+      -moz-window-dragging: drag !important;
+    }
+    .gg-controls-surface {
+      position: absolute !important;
+      pointer-events: none !important;
+      background: transparent !important;
+      transform: none !important;
+    }
+    [data-gg-canvas] .titlebar-button::before,
+    [data-gg-canvas] .titlebar-button::after {
+      visibility: hidden !important;
+    }
+
+    .titlebar-buttonbox-container,
+    .titlebar-buttonbox,
+    .titlebar-button {
+      overflow: visible !important;
+    }
+
+    .titlebar-button:focus-visible {
+      outline: 2px solid Highlight !important;
+      outline-offset: -3px !important;
+      border-radius: 6px !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .titlebar-button::before,
+      .titlebar-button::after {
+        transition: none !important;
+      }
+    }
+  }
+}

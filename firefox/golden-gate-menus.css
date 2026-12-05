@@ -1,0 +1,21 @@
+/* Windows popup surfaces: one painted panel inside a transparent popup host.
+   The macOS theme's appearance:menupopup paints an extra native outer shell
+   on Windows, surrounding Firefox's own ::part(content) surface. */
+@-moz-document url-prefix("chrome://") {
+  @media (-moz-platform: windows) and (not (forced-colors: active)) {
+    :root :is(menupopup, panel:is([type="arrow"], [type="autocomplete-richlistbox"])) {
+      appearance: none !important;
+      background: transparent !important;
+      border: none !important;
+      outline: none !important;
+      box-shadow: none !important;
+      --panel-background-color: light-dark(rgba(246,246,248,.97), rgba(48,48,50,.97)) !important;
+      --gg-popup-edge: light-dark(rgba(0,0,0,.16), rgba(255,255,255,.16));
+      --panel-border-color: transparent !important;
+      --panel-border-radius: 12px !important;
+      /* Use Firefox's shared shadow-DOM tokens for both panel types. An inset
+         edge also works where internal menu styles suppress normal borders. */
+      --panel-box-shadow: inset 0 0 0 1px var(--gg-popup-edge), 0 0 4px rgba(0,0,0,.2) !important;
+    }
+  }
+}

@@ -1,0 +1,17 @@
+.firefox-backups/
+.firefox-qa/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+node_modules/
+profiles/
+prefs.js
+user.js
+cookies.sqlite*
+places.sqlite*
+logins.json
+key4.db
+sessionstore*
+sessionstore-backups/

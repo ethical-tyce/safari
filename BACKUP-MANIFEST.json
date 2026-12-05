@@ -1,0 +1,77 @@
+{
+  "backup_date": "2026-12-05",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "16b86874869c71e3a60ca1dd492115a5a683aafc3ac13c52c9d3993953a51b86"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "b5e2ff0160425bf208cb7d59c1439f1089a1fc4ed5a9e4f631bb1b3674f481de"
+    },
+    {
+      "path": "chrome/userChrome.css",
+      "sha256": "eeaa45d359e584045f0d4478dcbcd950e2825c12cfd60281e3f1e7999d63e682"
+    },
+    {
+      "path": "chrome/userContent.css",
+      "sha256": "0b628c1b392a366116810c09488abd9fbf25fd17f44f0e6484dfd77731569169"
+    },
+    {
+      "path": "docs/GWfox-T-README.md",
+      "sha256": "8564a8b3375dc933757f29c8f67d402d41c1cfe9f71de4ac47e593a5d03b1879"
+    },
+    {
+      "path": "docs/preview.png",
+      "sha256": "7d4fa6a48ceba548f9975eec8131cbbe25bd420d8fcf56dc0a44f6a9c43ac4a1"
+    },
+    {
+      "path": "firefox/golden-gate-autoconfig.js",
+      "sha256": "fdf5e93d13ac11fd2f9581c80f348a7291ab2d16aca34225a0fbca981fb4cb83"
+    },
+    {
+      "path": "firefox/golden-gate-controls.css",
+      "sha256": "ebcf68b06a65b774aec27db7fbb48b07c2ffd5cbde135e020804bede7d93f094"
+    },
+    {
+      "path": "firefox/golden-gate-controls.uc.js",
+      "sha256": "6c47bda82a21a98bdc0402c9db809071f67bfc900807e3652131155d7d81a3d1"
+    },
+    {
+      "path": "firefox/golden-gate-menus.css",
+      "sha256": "6703cc949c74638fef53f5621bbd334344149db6021489e084306586f42f1289"
+    },
+    {
+      "path": "firefox/golden-gate.cfg",
+      "sha256": "cd612ff8511f2a76fbda96a33f591fc95194ba3e101cfd6c4f1c153f0ce9b0f7"
+    },
+    {
+      "path": "firefox/install.py",
+      "sha256": "a14a2ea06084169a4585fc6eaa2b5ef972f63e9d516e323548ff607bb2fc48de"
+    },
+    {
+      "path": "firefox/reference-anki-motion.json",
+      "sha256": "d15d220eabdd4f9cbff988349905419e92e3d49e71504cccd002a36738eb965c"
+    },
+    {
+      "path": "firefox/test-controls.cjs",
+      "sha256": "c2674bc2e482fe516521767b476ba388c53cc02c62f3f74340b731b865d38a3f"
+    },
+    {
+      "path": "firefox/test-sampling.cjs",
+      "sha256": "c3fc176dd20a2a2b290f5c1ea1b782ac982ec0ddc17413b4a41f7b65df30305d"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+    },
+    {
+      "path": "README.md",
+      "sha256": "002cf90f9570fbe911fb9a5d603f9f021f89888aafd47d09ac9ed17e62c9d8b6"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "sha256": "24cdd63e4a3882ce10f9aa911dc3600461b34bb1cfc5ee73f89de349a9576e70"
+    }
+  ]
+}
