@@ -3,19 +3,19 @@
   "files": [
     {
       "path": ".gitattributes",
-      "sha256": "16b86874869c71e3a60ca1dd492115a5a683aafc3ac13c52c9d3993953a51b86"
+      "sha256": "b0d1cc723e0bfc9f024f057d8d66c19f9bb6fe7716c528bc378050f30522ddbc"
     },
     {
       "path": ".gitignore",
-      "sha256": "b5e2ff0160425bf208cb7d59c1439f1089a1fc4ed5a9e4f631bb1b3674f481de"
+      "sha256": "6e16a9e5c0cdfd7de3034833f58640c2ea31259a5099d61018de1be4bbb43e53"
     },
     {
       "path": "chrome/userChrome.css",
-      "sha256": "eeaa45d359e584045f0d4478dcbcd950e2825c12cfd60281e3f1e7999d63e682"
+      "sha256": "5289a60e70f59ec4b4fb371c3016868bc3fc9be4a9457004c45f4f332cba59bd"
     },
     {
       "path": "chrome/userContent.css",
-      "sha256": "0b628c1b392a366116810c09488abd9fbf25fd17f44f0e6484dfd77731569169"
+      "sha256": "03b7f5bca5546b2fdd3645a242a27bbfed9c9e44db5e52680828dfe295842dd4"
     },
     {
       "path": "docs/GWfox-T-README.md",
@@ -31,11 +31,11 @@
     },
     {
       "path": "firefox/golden-gate-controls.css",
-      "sha256": "ebcf68b06a65b774aec27db7fbb48b07c2ffd5cbde135e020804bede7d93f094"
+      "sha256": "2b11a97058a98d3857fe39771cb0e0962fd26f26cd907592f5d058cabd74edc0"
     },
     {
       "path": "firefox/golden-gate-controls.uc.js",
-      "sha256": "6c47bda82a21a98bdc0402c9db809071f67bfc900807e3652131155d7d81a3d1"
+      "sha256": "63b65ad1b9c7eb5164978ea01370446f354aacb7db70105280f7e458659de6ae"
     },
     {
       "path": "firefox/golden-gate-menus.css",
@@ -51,11 +51,11 @@
     },
     {
       "path": "firefox/reference-anki-motion.json",
-      "sha256": "d15d220eabdd4f9cbff988349905419e92e3d49e71504cccd002a36738eb965c"
+      "sha256": "4dceb27994d7b9d35357aa42f65398cfa695a0b27c82b2960df653e5270d1dbe"
     },
     {
       "path": "firefox/test-controls.cjs",
-      "sha256": "c2674bc2e482fe516521767b476ba388c53cc02c62f3f74340b731b865d38a3f"
+      "sha256": "6cc3cdf39facd16be34c968cd4fce0c7775665ec557a146fb56c3854ca0a285c"
     },
     {
       "path": "firefox/test-sampling.cjs",
@@ -71,7 +71,8 @@
     },
     {
       "path": "THIRD_PARTY.md",
-      "sha256": "24cdd63e4a3882ce10f9aa911dc3600461b34bb1cfc5ee73f89de349a9576e70"
+      "sha256": "4950c8cb8902eb7bba1917754b6a2079b08515ea3fa17924304c84e949371d3d"
     }
-  ]
+  ],
+  "text_encoding": "UTF-8; text line endings normalized to LF for portable checksums"
 }
