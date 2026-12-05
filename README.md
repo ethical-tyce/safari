@@ -8,7 +8,7 @@ This customizes Firefox; it is not Apple's Safari browser.
 ## Included
 
 - The complete current `userChrome.css` and `userContent.css` theme.
-- Anki-matched close, minimize, expand and restore icon geometry.
+- 14px control faces with proportionally scaled Anki-matched close, minimize, expand and restore icons.
 - A shared, supersampled painter with explicit alpha-aware area averaging.
 - Directional stretch and spring rebound, including release outside the window.
 - Draggable gaps around the controls and a shared single-surface menu correction.
@@ -19,7 +19,7 @@ maximum deformation. Adjust `RESPONSE_DISTANCE` in `firefox/golden-gate-controls
 
 ## Restore on Windows
 
-1. In Firefox, open `about:support` and use **Profile Folder → Open Folder**.
+1. In Firefox, open `about:support` and use **Profile Folder â†’ Open Folder**.
    Note the profile path and the **Application Binary** path, then fully quit Firefox.
 2. Back up any existing theme files in that profile's `chrome` folder. To restore
    this complete theme, copy the two CSS files from this repository's `chrome`

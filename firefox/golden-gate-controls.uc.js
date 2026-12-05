@@ -348,7 +348,8 @@
           sample.setTransform(density, 0, 0, density, -originX * density, -originY * density);
           sample.translate(b.x + b.width / 2 + x, b.y + b.height / 2 + y);
           sample.scale(scale, scale); sample.transform(1+xx, xy, xy, 1+yy, 0, 0);
-          const radius = 7.5;
+          const diameter = Number.parseFloat(face.width) || 14;
+          const radius = diameter / 2;
           const fill = sample.createLinearGradient(0,-radius,0,radius);
           fill.addColorStop(0,color("--gg-top")); fill.addColorStop(.48,color("--gg-middle")); fill.addColorStop(1,color("--gg-bottom"));
           sample.fillStyle = fill;
@@ -361,7 +362,7 @@
           sample.strokeStyle = rim; sample.lineWidth = .7;
           sample.beginPath(); sample.arc(0,0,radius-.35,0,Math.PI*2); sample.stroke();
           sample.globalAlpha = Number(symbol.opacity);
-          sample.scale(15/13,15/13); sample.strokeStyle = symbol.getPropertyValue("--gg-symbol").trim();
+          sample.scale(diameter/13,diameter/13); sample.strokeStyle = symbol.getPropertyValue("--gg-symbol").trim();
           sample.fillStyle = sample.strokeStyle; sample.lineWidth = 1.5; sample.lineCap = "round";
           if (button.classList.contains("titlebar-close")) {
             sample.beginPath(); sample.moveTo(-2.5,-2.5); sample.lineTo(2.5,2.5); sample.moveTo(-2.5,2.5); sample.lineTo(2.5,-2.5); sample.stroke();

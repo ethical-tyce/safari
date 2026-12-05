@@ -11,7 +11,7 @@
     },
     {
       "path": "chrome/userChrome.css",
-      "sha256": "5289a60e70f59ec4b4fb371c3016868bc3fc9be4a9457004c45f4f332cba59bd"
+      "sha256": "58a7bcb7ffbe9bd23c209cf3d2a60bb1c2b0db5f0883310afb68f3761e30f521"
     },
     {
       "path": "chrome/userContent.css",
@@ -23,7 +23,7 @@
     },
     {
       "path": "docs/preview.png",
-      "sha256": "7d4fa6a48ceba548f9975eec8131cbbe25bd420d8fcf56dc0a44f6a9c43ac4a1"
+      "sha256": "11b88eafea0863746fe5fa4a49bf83ebe1839e2a13a01c69fed097b8b2e7b9f7"
     },
     {
       "path": "firefox/golden-gate-autoconfig.js",
@@ -31,11 +31,11 @@
     },
     {
       "path": "firefox/golden-gate-controls.css",
-      "sha256": "2b11a97058a98d3857fe39771cb0e0962fd26f26cd907592f5d058cabd74edc0"
+      "sha256": "002aa601deef68be866014b3d2aa5fefef309a1aac8fc58a0cde15dddc899f25"
     },
     {
       "path": "firefox/golden-gate-controls.uc.js",
-      "sha256": "63b65ad1b9c7eb5164978ea01370446f354aacb7db70105280f7e458659de6ae"
+      "sha256": "7cb5e0bbdf610c68406c559a57632120de74a61870a460d3a3919bb7409d8490"
     },
     {
       "path": "firefox/golden-gate-menus.css",
@@ -67,7 +67,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "002cf90f9570fbe911fb9a5d603f9f021f89888aafd47d09ac9ed17e62c9d8b6"
+      "sha256": "26200ee3fa80f5b2c4e267e2142bf0ff52ba3a41187378cfc396e4693c4eb758"
     },
     {
       "path": "THIRD_PARTY.md",
